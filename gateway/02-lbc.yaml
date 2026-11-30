@@ -1,0 +1,14 @@
+apiVersion: gateway.k8s.aws/v1
+kind: LoadBalancerConfiguration
+metadata:
+  name: roboshop-alb
+  namespace: roboshop
+spec:
+  scheme: internet-facing
+  ipAddressType: ipv4
+  listenerConfigurations:
+  - protocolPort: HTTPS:443
+    certificates:
+    - arn:aws:acm:us-east-1:466671146848:certificate/8c3a8eaa-d217-4718-8592-8d0600f7ed6a
+
+# We are going to use ALB, Listener
