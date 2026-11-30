@@ -49,5 +49,4 @@ spec:
   serviceRef:
     name: app-1 # route traffic to the awesome-service
     port: 80
-  targetGroupARN: arn:aws:elasticloadbalancing:us-east-1:160885265516:targetgroup/roboshop-dev-frontend/13ffd560fd8ed9f8
-  targetType: ip
+  targetGroupARN: arn:aws:elasticloadbalancing:us-east-1:466671146848:targetgroup/app-1-tg/0211050923f8a265
